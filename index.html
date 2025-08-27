@@ -6,12 +6,21 @@
     <title>Random Chord Generator</title>
     <link rel="icon" href="favicon.svg">
     <link rel="stylesheet" href="styles.css">
+    <!-- VexFlow for musical notation -->
+    <script src="https://cdn.jsdelivr.net/npm/vexflow@4.2.2/build/cjs/vexflow.js"></script>
+    <!-- Tone.js for sound -->
+    <script src="https://unpkg.com/tone@next/build/Tone.js"></script>
 </head>
 
 <body>
     <div class="container">
         <h1>Random Chord Generator</h1>
         <div class="chord-display" id="chordDisplay">Click the button!</div>
+        <div id="staff" class="staff"></div>
+        <div class="controls">
+            <button id="playChordBtn">Play Chord</button>
+            <button id="playNotesBtn">Play Notes</button>
+        </div>
         <button id="generateBtn">Generate Chord</button>
     </div>
     <script src="script.js"></script>
