@@ -77,10 +77,12 @@ async function playChord(notes) {
 async function playNotes(notes) {
     await Tone.start();
     const synth = new Tone.Synth().toDestination();
+    const noteLength = 0.3;
+    const noteInterval = 0.5;
+    let time = Tone.now();
     for (let n of notes) {
-        synth.triggerAttackRelease(n, "0.3");
-        await Tone.Transport.scheduleOnce(() => { }, "+0.5");
-        await new Promise(res => setTimeout(res, 500));
+        synth.triggerAttackRelease(n, noteLength, time);
+        time += noteInterval;
     }
 }
 
