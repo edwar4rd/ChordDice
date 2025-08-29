@@ -41,21 +41,20 @@ function getChordNotesWithOctave(root, type, baseOctave = 4) {
 }
 
 // Render chord on staff using VexFlow
-function renderStaff(chordNotes, root, type) {
+function renderStaff(chordNotes) {
     // Clean up previous rendering
-    document.getElementById('staff').innerHTML = "";
-
     const { Factory, EasyScore, System } = Vex.Flow;
-    const vf = new Factory({
+    const width = document.getElementById('staff').clientWidth;
+    const height = document.getElementById('staff').clientHeight;
+    vf = new Factory({
         renderer: { elementId: 'staff' },
     });
 
-    const score = vf.EasyScore();
+    vf.getContext().clear();
 
-    const width = document.getElementById('staff').clientWidth;
+    const score = vf.EasyScore();
     const system = vf.System({ width: width });
 
-    console.log("(" + chordNotes.join(" ") + ")/w");
     system
         .addStave({
             voices: [
