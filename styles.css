@@ -2,8 +2,8 @@ body {
     background: #232946;
     color: #fffffe;
     font-family: 'Segoe UI', sans-serif;
-    margin: 0;
-    height: 100vh;
+    margin: 10vh 0 0 0;
+    height: 80vh;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -35,7 +35,7 @@ h1 {
     display: flex;
     justify-content: center;
     margin: 3vmin 0 3vmin 0;
-    height: 24vmin;
+    height: 20vmin;
 }
 
 .controls {
@@ -43,7 +43,7 @@ h1 {
 }
 
 button {
-    background: #eebbc3;
+    background: #eebbd0;
     color: #232946;
     border: none;
     padding: 3vmin 5vmin;
